@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.31](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.31) | 실행할 때 로고 애니메이션 2종과 타이틀 배경 8종에서 하나씩 선택됩니다. 클릭이나 키 입력으로 인트로를 건너뛸 수 있습니다. |
 | [v0.8.30](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.30) | 일반 원정에도 개인별 귀환 기록과 희생·도주를 추가했습니다. 일반 원정과 마왕 토벌에서 도주를 목격한 단원은 호감도가 낮아지고, 동료의 희생으로 살아남으면 죄책감이 생길 수 있습니다. 개인 대화로 마음을 돌보세요. |
 | [v0.8.29](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.29) | 왕실 토벌대 귀환 보고서에 개인별 최후와 탈출 경위를 기록합니다. 친분과 성격에 따라 동료를 구하려 대신 희생하거나 홀로 이탈할 수 있습니다. |
 | [v0.8.28](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.28) | 마왕 토벌에서 민첩·체력·건강·감각·정신력, 숨은 행운, 선천·후천 특성과 출발 당시 부상을 반영해 생환자를 결정합니다. 행운이 높아도 생존이 보장되지는 않습니다. |
