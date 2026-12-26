@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.42](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.42) | 스토리 모드에 경영 담당자의 성별에 따른 오프닝 5장과 로건의 첫날 대화를 추가했습니다. 실제 탭을 둘러보고 생성된 세계의 주요 기록을 읽은 뒤 운영을 시작합니다. 방향키와 스페이스바로 진행하며 중간부터 이어갈 수 있습니다. |
 | [v0.8.41](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.41) | 개성 NPC 15명을 추가해 면접자 얼굴이 45종, 표정이 인물당 14종으로 늘었습니다. 최근 면접자와 얼굴이 덜 겹치도록 배정하고 채용 뒤에도 같은 얼굴을 유지합니다. |
 | [v0.8.40](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.40) | 면접 중 지원자의 눈과 입 모양을 더 쉽게 볼 수 있도록 얼굴을 확대하고 질문 분류 버튼을 초상화 옆으로 옮겼습니다. |
 | [v0.8.39](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.39) | 면접에서 질문과 압박, 모순 추궁에 따라 지원자의 표정이 달라집니다. 퇴장할 때는 마지막 표정을 크게 보여줍니다. 단원 상세에는 직업과 착용 장비, 부상 상태를 반영한 페이퍼돌 전신을 표시합니다. |
