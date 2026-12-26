@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.29](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.29) | 왕실 토벌대 귀환 보고서에 개인별 최후와 탈출 경위를 기록합니다. 친분과 성격에 따라 동료를 구하려 대신 희생하거나 홀로 이탈할 수 있습니다. |
 | [v0.8.28](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.28) | 마왕 토벌에서 민첩·체력·건강·감각·정신력, 숨은 행운, 선천·후천 특성과 출발 당시 부상을 반영해 생환자를 결정합니다. 행운이 높아도 생존이 보장되지는 않습니다. |
 | [v0.8.27](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.27) | 일반 던전은 한 조만 진입할 수 있습니다. 1부 가을 북부 구조는 여러 조를 선택하고, 마왕 출현 시에는 부상자와 미편성 단원을 포함한 현역 전원을 파견하세요. 본부에서 시설을 한 단계씩 매각할 수 있습니다. |
 | [v0.8.26](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.26) | 스토리와 무한 모드, 사계절과 도시별 효과를 추가했습니다. 단원 명부에서 개인 대화를, 세계 지도에서 본부 이전을 진행하세요. 전 직장 조회와 1분 자기소개, 마왕과 용사 사건도 추가했습니다. 기존 길드는 기존 모드로 이어집니다. |
