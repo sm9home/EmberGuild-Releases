@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.24](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.24) | 첫 화면에서 현재 설치된 게임의 패치 노트를 오프라인으로 읽을 수 있습니다. |
 | [v0.8.23](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.23) | Windows 런처가 최신 버전과 패치 노트를 확인합니다. 설치 전 확인, 자동 설치, 확인 끄기를 지원합니다. 다운로드 진행률과 서명 검증, 오프라인 실행 및 이전 버전 복구를 추가했습니다. |
 
 ## 경영 담당자와 원정 전리품
