@@ -24,6 +24,10 @@
 | [![훈련장 복구 비용과 길드 시설 여섯 곳](hall-v0.8.22.png)](hall-v0.8.22.png) | [![핀의 잿빛 굴 단독 원정 계획과 예상 성공률](expedition-v0.8.22.png)](expedition-v0.8.22.png) |
 | 가진 돈은 320실버. 훈련장 복구에 140실버를 쓸까요, 새 단원의 주급을 위해 남겨 둘까요? | 핀 혼자 잿빛 굴에 가면 예상 성공률은 55~75%입니다. 지금 출발할까요, 한 명 더 구할까요? |
 
+### 버전별 패치 노트 · v0.8.25
+
+![최신순으로 정렬된 패치 노트와 버전별 변경 내용](notes-v0.8.25.png)
+
 ## 설치와 실행
 
 1. [최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)의 **Assets**에서 파일명이 **EmberGuild-Windows-** 로 시작하는 ZIP을 받으세요.
@@ -59,4 +63,5 @@ GitHub가 자동 생성하는 **Source code** 압축 파일에는 게임 실행 
 ## 개발 기록
 
 [전체 업데이트 기록](CHANGELOG.md)에서 초기 세계 지도부터 경영 담당자 특성까지 버전별 변화를 볼 수 있습니다. 이 저장소의 [배포 파일과 패치 노트](https://github.com/sm9home/EmberGuild-Releases/releases)는 v0.8.22부터 제공됩니다.
+
 
