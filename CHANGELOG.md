@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.34](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.34) | 세계 생성과 경영 담당자 설정까지 타이틀곡이 이어집니다. ESC 메뉴에 이번 실행의 타이틀 배경과 로고를 적용하고 개인 대화 버튼을 선택한 단원의 능력치 위로 옮겼습니다. |
 | [v0.8.33](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.33) | 새 길드 운영을 시작하거나 저장한 게임을 불러오면 ‘스산한 긴장감’이 반복 재생됩니다. ESC 메뉴와 환경설정에서도 같은 곡이 이어지고 첫 화면으로 돌아가면 타이틀곡으로 전환됩니다. |
 | [v0.8.32](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.32) | 첫 화면에서 타이틀곡 ‘잿불의 서약’이 반복 재생됩니다. 환경설정에서 BGM 볼륨을 조절하고 적용을 누르면 저장됩니다. 0%로 설정하면 음소거됩니다. |
 | [v0.8.31](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.31) | 실행할 때 로고 애니메이션 2종과 타이틀 배경 8종에서 하나씩 선택됩니다. 클릭이나 키 입력으로 인트로를 건너뛸 수 있습니다. |
