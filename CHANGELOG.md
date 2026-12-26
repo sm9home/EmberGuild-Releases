@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.33](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.33) | 새 길드 운영을 시작하거나 저장한 게임을 불러오면 ‘스산한 긴장감’이 반복 재생됩니다. ESC 메뉴와 환경설정에서도 같은 곡이 이어지고 첫 화면으로 돌아가면 타이틀곡으로 전환됩니다. |
 | [v0.8.32](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.32) | 첫 화면에서 타이틀곡 ‘잿불의 서약’이 반복 재생됩니다. 환경설정에서 BGM 볼륨을 조절하고 적용을 누르면 저장됩니다. 0%로 설정하면 음소거됩니다. |
 | [v0.8.31](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.31) | 실행할 때 로고 애니메이션 2종과 타이틀 배경 8종에서 하나씩 선택됩니다. 클릭이나 키 입력으로 인트로를 건너뛸 수 있습니다. |
 | [v0.8.30](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.30) | 일반 원정에도 개인별 귀환 기록과 희생·도주를 추가했습니다. 일반 원정과 마왕 토벌에서 도주를 목격한 단원은 호감도가 낮아지고, 동료의 희생으로 살아남으면 죄책감이 생길 수 있습니다. 개인 대화로 마음을 돌보세요. |
