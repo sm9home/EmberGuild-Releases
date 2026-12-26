@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.36](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.36) | 경영 담당자의 성별과 나이에 따라 전신 일러스트가 바뀝니다. 인물 미리보기와 단원 명부에서 그림을 누르면 확대할 수 있습니다. |
 | [v0.8.35](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.35) | 길드 본부를 여섯 방이 보이는 단면도로 바꿨습니다. 복구·확장·매각한 방만 단계에 따라 달라집니다. 방에 마우스를 올리면 아래에 단원과 활동이 표시되고 클릭하면 관리할 시설을 선택합니다. |
 | [v0.8.34](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.34) | 세계 생성과 경영 담당자 설정까지 타이틀곡이 이어집니다. ESC 메뉴에 이번 실행의 타이틀 배경과 로고를 적용하고 개인 대화 버튼을 선택한 단원의 능력치 위로 옮겼습니다. |
 | [v0.8.33](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.33) | 새 길드 운영을 시작하거나 저장한 게임을 불러오면 ‘스산한 긴장감’이 반복 재생됩니다. ESC 메뉴와 환경설정에서도 같은 곡이 이어지고 첫 화면으로 돌아가면 타이틀곡으로 전환됩니다. |
