@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.37](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.37) | 기본 창을 1280×720으로 변경하고 16:9 화면에 맞춰 메뉴, 지도, 본부, 인물 화면과 단원 명부를 재배치했습니다. 기존 해상도 설정은 가까운 16:9 크기로 맞춥니다. |
 | [v0.8.36](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.36) | 경영 담당자의 성별과 나이에 따라 전신 일러스트가 바뀝니다. 인물 미리보기와 단원 명부에서 그림을 누르면 확대할 수 있습니다. |
 | [v0.8.35](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.35) | 길드 본부를 여섯 방이 보이는 단면도로 바꿨습니다. 복구·확장·매각한 방만 단계에 따라 달라집니다. 방에 마우스를 올리면 아래에 단원과 활동이 표시되고 클릭하면 관리할 시설을 선택합니다. |
 | [v0.8.34](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.34) | 세계 생성과 경영 담당자 설정까지 타이틀곡이 이어집니다. ESC 메뉴에 이번 실행의 타이틀 배경과 로고를 적용하고 개인 대화 버튼을 선택한 단원의 능력치 위로 옮겼습니다. |
