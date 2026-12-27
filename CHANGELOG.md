@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.47](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.47) | 컷신이 시작되거나 끝날 때 기존 곡이 잦아들면서 다음 곡이 1.2초에 걸쳐 자연스럽게 이어집니다. |
 | [v0.8.46](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.46) | 서장에 ‘기울어진 길드’, 왕실 소집과 출정에 ‘마왕 부활과 출정’, 귀환과 장례식에 ‘꺼지지 않은 잿불’을 추가했습니다. 컷신에도 기존 BGM 볼륨 설정이 적용됩니다. |
 | [v0.8.45](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.45) | 합동 장례식 이후 단원들은 고인과의 관계와 성격에 따라 한동안 훈련이나 원정을 거부할 수 있습니다. 개인 대화에서 이야기를 들어 주거나 조용히 곁을 지키면 회복에 도움이 됩니다. |
 | [v0.8.44](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.44) | 스토리 2부 첫날에 합동 장례식이 열립니다. 생환자의 관계와 구조 경험에 따라 추도사가 달라지고 치료 중인 단원은 편지를 보냅니다. 소식에서 추도사를 다시 읽을 수 있습니다. |
