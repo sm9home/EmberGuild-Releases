@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.50](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.50) | 1부에 계절별 잔당 소탕과 위기 전갈, 로건 긴급 지원을 추가했습니다. 원정당 0.1% 확률로 성장 가능한 생환자 한 명이 각성합니다. 보고서에서 전사·부상·추가 보상·각성을 색과 건수로 구분합니다. |
 | [v0.8.49](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.49) | 서장부터 마왕 토벌 출정까지 로건의 대사에 표정 13종을 적용했습니다. 1부 단원 명부에서 로건과 하루 한 번 대화할 수 있습니다. |
 | [v0.8.48](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.48) | 첫 대화창의 경영 담당자 초상화 여백을 줄이고 면접 중 표정이 바뀌어도 얼굴 크기가 일정하도록 조정했습니다. 로건의 평상복과 전투복, 표정 13종을 새 그림으로 교체했습니다. |
 | [v0.8.47](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.47) | 컷신이 시작되거나 끝날 때 기존 곡이 잦아들면서 다음 곡이 1.2초에 걸쳐 자연스럽게 이어집니다. |
