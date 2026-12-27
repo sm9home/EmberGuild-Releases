@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.8.49](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.49) | 서장부터 마왕 토벌 출정까지 로건의 대사에 표정 13종을 적용했습니다. 1부 단원 명부에서 로건과 하루 한 번 대화할 수 있습니다. |
 | [v0.8.48](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.48) | 첫 대화창의 경영 담당자 초상화 여백을 줄이고 면접 중 표정이 바뀌어도 얼굴 크기가 일정하도록 조정했습니다. 로건의 평상복과 전투복, 표정 13종을 새 그림으로 교체했습니다. |
 | [v0.8.47](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.47) | 컷신이 시작되거나 끝날 때 기존 곡이 잦아들면서 다음 곡이 1.2초에 걸쳐 자연스럽게 이어집니다. |
 | [v0.8.46](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.8.46) | 서장에 ‘기울어진 길드’, 왕실 소집과 출정에 ‘마왕 부활과 출정’, 귀환과 장례식에 ‘꺼지지 않은 잿불’을 추가했습니다. 컷신에도 기존 BGM 볼륨 설정이 적용됩니다. |
