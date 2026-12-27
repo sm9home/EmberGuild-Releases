@@ -1,6 +1,6 @@
 # 잿불의 서약 · EmberGuild
 
-**[Windows 64비트 다운로드 · v0.9.0](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.0/EmberGuild-Windows-v0.9.0.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
+**[Windows 64비트 다운로드 · v0.9.1](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.1/EmberGuild-Windows-v0.9.1.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
 
 한국어 · 중세 판타지 길드 경영 시뮬레이션 · 개발 중
 
@@ -31,6 +31,14 @@
 | **세계 제작실** | **원정 계획** |
 | [![세계 지도와 국경, 시작 도시 선택](world-v0.8.50.png)](world-v0.8.50.png) | [![원정지와 작전 지침 선택](trip-v0.8.50.png)](trip-v0.8.50.png) |
 | 시드와 역사 기간을 정하고 도시를 고르세요. 스토리 모드에서는 로건의 길드를 재건하고, 무한 모드에서는 직접 길드장을 맡습니다. | 조를 편성하고 예상 성공률을 살펴보세요. 전투는 단원들이 맡습니다. 같은 지침을 받아도 서로를 구하거나 버릴 수 있고, 전사자는 돌아오지 않습니다. |
+
+## v0.9.1 · 수복과 방어
+
+원정 탭에서 조를 편성하고 세계 지도에서 붉은 점령지나 주황색 원으로 표시된 공습 예정지를 선택하세요. 여러 조를 함께 파견할 수 있습니다. 다음 날 전투 결과와 귀환 보고서가 도착합니다.
+
+![공습 예고와 방어 원정 편성](defense-v0.9.1.png)
+
+본부가 함락되면 모든 시설이 0단계인 임시 거점으로 피난합니다. 우리 길드나 연합군이 옛 본부를 되찾으면 자동 복귀하며, 원래 시설은 각각 1~3단계씩 손상됩니다.
 
 ## v0.9.0 · 움직이는 전선
 
