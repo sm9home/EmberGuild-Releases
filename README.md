@@ -1,6 +1,6 @@
 # 잿불의 서약 · EmberGuild
 
-**[Windows 64비트 다운로드 · v0.9.1](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.1/EmberGuild-Windows-v0.9.1.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
+**[Windows 64비트 다운로드 · v0.9.11](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.11/EmberGuild-Windows-v0.9.11.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
 
 한국어 · 중세 판타지 길드 경영 시뮬레이션 · 개발 중
 
@@ -31,6 +31,10 @@
 | **세계 제작실** | **원정 계획** |
 | [![세계 지도와 국경, 시작 도시 선택](world-v0.8.50.png)](world-v0.8.50.png) | [![원정지와 작전 지침 선택](trip-v0.8.50.png)](trip-v0.8.50.png) |
 | 시드와 역사 기간을 정하고 도시를 고르세요. 스토리 모드에서는 로건의 길드를 재건하고, 무한 모드에서는 직접 길드장을 맡습니다. | 조를 편성하고 예상 성공률을 살펴보세요. 전투는 단원들이 맡습니다. 같은 지침을 받아도 서로를 구하거나 버릴 수 있고, 전사자는 돌아오지 않습니다. |
+
+## v0.9.11 · 용사 출현과 타락
+
+마왕 부활 후 우리 길드나 다른 길드에서 용사가 나타납니다. 타락한 용사는 길드를 떠나 마왕군 선봉에 서며 수복·방어 요구 전력이 6 오릅니다. 면접과 단원 명부에 새 얼굴과 표정, 직업별 복장과 무기를 추가했습니다.
 
 ## v0.9.1 · 수복과 방어
 
