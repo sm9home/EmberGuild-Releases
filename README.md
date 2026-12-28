@@ -1,6 +1,6 @@
 # 잿불의 서약 · EmberGuild
 
-**[Windows 64비트 다운로드 · v0.9.29](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.29/EmberGuild-Windows-v0.9.29.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
+**[Windows 64비트 다운로드 · v0.9.30](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.30/EmberGuild-Windows-v0.9.30.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
 
 한국어 · 중세 판타지 길드 경영 시뮬레이션 · 개발 중
 
@@ -31,6 +31,10 @@
 | **세계 제작실** | **원정 계획** |
 | [![세계 지도와 국경, 시작 도시 선택](world-v0.8.50.png)](world-v0.8.50.png) | [![원정지와 작전 지침 선택](trip-v0.8.50.png)](trip-v0.8.50.png) |
 | 시드와 역사 기간을 정하고 도시를 고르세요. 스토리 모드에서는 로건의 길드를 재건하고, 무한 모드에서는 직접 길드장을 맡습니다. | 조를 편성하고 예상 성공률을 살펴보세요. 전투는 단원들이 맡습니다. 같은 지침을 받아도 서로를 구하거나 버릴 수 있고, 전사자는 돌아오지 않습니다. |
+
+## v0.9.30 · 말을 잇는 면접
+
+면접은 대화 이어가기로 시작합니다. 지원자가 밝힌 사연에 따라 후속 질문이 바뀌며 다른 주제로 넘어갔다가 앞서 꺼낸 이야기를 다시 물을 수 있습니다. 12가지 개인 사연과 전 직업 24종, 희망 포지션 5종, 특기 14종에 맞는 질문을 추가했습니다. 지원자도 급여일과 동료, 의무 근무 등을 되묻습니다. 주황색 질문은 압박이 될 수 있습니다. 기존 주제와 이력서 검증은 왼쪽 목록에서 선택하세요.
 
 ## v0.9.29 · 5일 주급과 생활 물가, 면접 대화
 
