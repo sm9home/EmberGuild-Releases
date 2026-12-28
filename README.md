@@ -1,6 +1,6 @@
 # 잿불의 서약 · EmberGuild
 
-**[Windows 64비트 다운로드 · v0.9.18](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.18/EmberGuild-Windows-v0.9.18.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
+**[Windows 64비트 다운로드 · v0.9.19](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.19/EmberGuild-Windows-v0.9.19.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
 
 한국어 · 중세 판타지 길드 경영 시뮬레이션 · 개발 중
 
@@ -31,6 +31,10 @@
 | **세계 제작실** | **원정 계획** |
 | [![세계 지도와 국경, 시작 도시 선택](world-v0.8.50.png)](world-v0.8.50.png) | [![원정지와 작전 지침 선택](trip-v0.8.50.png)](trip-v0.8.50.png) |
 | 시드와 역사 기간을 정하고 도시를 고르세요. 스토리 모드에서는 로건의 길드를 재건하고, 무한 모드에서는 직접 길드장을 맡습니다. | 조를 편성하고 예상 성공률을 살펴보세요. 전투는 단원들이 맡습니다. 같은 지침을 받아도 서로를 구하거나 버릴 수 있고, 전사자는 돌아오지 않습니다. |
+
+## v0.9.19 · 사건 수첩과 엇갈린 증언
+
+사건 수첩을 6종에서 24종으로 늘렸습니다. 새 면접에서는 지원자의 선천 특성과 숨은 능력치에 따라 사건마다 두 가지 쟁점과 네 가지 진상이 갈립니다. 같은 기록에도 사정과 말투가 달라집니다. 이미 진행 중인 면접은 기존 사건을 유지합니다.
 
 ## v0.9.18 · 면접실과 사건 수첩
 
