@@ -1,6 +1,6 @@
 # 잿불의 서약 · EmberGuild
 
-**[Windows 64비트 다운로드 · v0.9.25](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.25/EmberGuild-Windows-v0.9.25.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
+**[Windows 64비트 다운로드 · v0.9.26](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.26/EmberGuild-Windows-v0.9.26.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
 
 한국어 · 중세 판타지 길드 경영 시뮬레이션 · 개발 중
 
@@ -31,6 +31,10 @@
 | **세계 제작실** | **원정 계획** |
 | [![세계 지도와 국경, 시작 도시 선택](world-v0.8.50.png)](world-v0.8.50.png) | [![원정지와 작전 지침 선택](trip-v0.8.50.png)](trip-v0.8.50.png) |
 | 시드와 역사 기간을 정하고 도시를 고르세요. 스토리 모드에서는 로건의 길드를 재건하고, 무한 모드에서는 직접 길드장을 맡습니다. | 조를 편성하고 예상 성공률을 살펴보세요. 전투는 단원들이 맡습니다. 같은 지침을 받아도 서로를 구하거나 버릴 수 있고, 전사자는 돌아오지 않습니다. |
+
+## v0.9.26 · 면접 사과와 초상화 개선
+
+증거 없는 추궁을 부인한 지원자가 자리에 남아 있다면 한 번 사과할 수 있습니다. 지원자의 성격과 담당자의 매력·언변에 따라 사과를 받아들이면 잃은 인내심 일부가 돌아옵니다. 곱슬머리 등 단원 초상화의 뒷머리와 옆선을 보정했습니다.
 
 ## v0.9.25 · 증거 없는 추궁
 
