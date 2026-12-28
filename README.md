@@ -1,6 +1,6 @@
 # 잿불의 서약 · EmberGuild
 
-**[Windows 64비트 다운로드 · v0.9.28](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.28/EmberGuild-Windows-v0.9.28.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
+**[Windows 64비트 다운로드 · v0.9.29](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.29/EmberGuild-Windows-v0.9.29.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
 
 한국어 · 중세 판타지 길드 경영 시뮬레이션 · 개발 중
 
@@ -31,6 +31,10 @@
 | **세계 제작실** | **원정 계획** |
 | [![세계 지도와 국경, 시작 도시 선택](world-v0.8.50.png)](world-v0.8.50.png) | [![원정지와 작전 지침 선택](trip-v0.8.50.png)](trip-v0.8.50.png) |
 | 시드와 역사 기간을 정하고 도시를 고르세요. 스토리 모드에서는 로건의 길드를 재건하고, 무한 모드에서는 직접 길드장을 맡습니다. | 조를 편성하고 예상 성공률을 살펴보세요. 전투는 단원들이 맡습니다. 같은 지침을 받아도 서로를 구하거나 버릴 수 있고, 전사자는 돌아오지 않습니다. |
+
+## v0.9.29 · 5일 주급과 생활 물가, 면접 대화
+
+1주는 5일입니다. 기존 계약은 남은 급여 횟수에 맞춰 환산합니다. 신규·갱신 계약 첫 ¼(주 단위 올림)은 의무 근무로, 도주·이적 시 기본 위약금과 주급 중 큰 금액을 가산합니다. 물가·장부에서 생활비를 확인하세요. 지역·계절·전황에 따라 식비와 희망 주급이 달라지고 마을 일거리와 공방 수입이 줄었습니다. 면접 질문을 문장으로 표시하고 협상 화면을 분리했습니다. 사건 24종에 배경 설명과 기록 대조를 추가했습니다.
 
 ## v0.9.28 · 표정별 눈 색과 헤어스타일 개선
 
