@@ -1,6 +1,6 @@
 # 잿불의 서약 · EmberGuild
 
-**[Windows 64비트 다운로드 · v0.9.35](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.35/EmberGuild-Windows-v0.9.35.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
+**[Windows 64비트 다운로드 · v0.9.36](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.36/EmberGuild-Windows-v0.9.36.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
 
 한국어 · 중세 판타지 길드 경영 시뮬레이션 · 개발 중
 
@@ -31,6 +31,10 @@
 | **세계 제작실** | **원정 계획** |
 | [![세계 지도와 국경, 시작 도시 선택](world-v0.8.50.png)](world-v0.8.50.png) | [![원정지와 작전 지침 선택](trip-v0.8.50.png)](trip-v0.8.50.png) |
 | 시드와 역사 기간을 정하고 도시를 고르세요. 스토리 모드에서는 로건의 길드를 재건하고, 무한 모드에서는 직접 길드장을 맡습니다. | 조를 편성하고 예상 성공률을 살펴보세요. 전투는 단원들이 맡습니다. 같은 지침을 받아도 서로를 구하거나 버릴 수 있고, 전사자는 돌아오지 않습니다. |
+
+## v0.9.36 · 면접 대화의 앞뒤 맞추기
+
+특성 조합별 면접 문답 96종을 읽고 73종의 대사를 다듬었습니다. 지원자가 하지 않은 말을 전제로 묻거나 질문의 요점을 놓치는 답변을 고쳤습니다. 이전 버전에서 진행 중이던 면접도 이어갈 수 있습니다.
 
 ## v0.9.35 · 특성 조합별 면접 문답 96종
 
