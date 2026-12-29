@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.9.39](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.39) | 선천 특성 세 가지가 어우러지는 면접 대화 5,793개를 하나씩 검토했습니다. 지원자가 앞서 말한 경험과 뒤이어 보인 행동에 맞춰 꼬리 질문과 답변을 다듬었습니다. |
 | [v0.9.38](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.38) | 선천 특성이 세 개인 지원자가 앞서 한 말에 맞춰 답하도록 상황별 후속 문답 205종을 새로 썼습니다. 면접 중 보이는 행동 64종은 대답과 분리해, 궁금할 때만 따로 물을 수 있습니다. |
 | [v0.9.37](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.37) | 선천 특성이 세 개인 지원자는 두 특성의 조합에 나머지 특성까지 반영해 답합니다. 기존 답변을 더 파고들거나 새로 드러난 말과 행동을 짚어 물을 수 있습니다. 특성별 문답 64종과 상황별 문답 23종을 추가했습니다. |
 | [v0.9.36](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.36) | 특성 조합별 면접 문답 96종을 읽고 73종의 대사를 다듬었습니다. 지원자가 하지 않은 말을 전제로 묻거나 질문의 요점을 놓치는 답변을 고쳤습니다. 이전 버전에서 진행 중이던 면접도 이어갈 수 있습니다. |
