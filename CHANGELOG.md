@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.9.5.2](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.5002) | 지원자에게 전과나 수배 이력이 있을 수 있습니다. 면접실의 사건·신원에서 정보길드에 조회하거나 본명을 추궁하세요. 수배자를 고용하면 경비대가 찾아옵니다. |
 | [v0.9.5.1](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.5001) | 길드 성향이 −1,000부터 +1,000까지 변합니다. 채용 · 명성에서 기록을 확인하세요. 다음 날부터 지원자의 성격과 면접 태도, 희망 주급이 달라집니다. 마을 구호와 장물 거래는 7일에 한 번 둘 중 하나를 선택할 수 있습니다. |
 | [v0.9.5.0](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.5000) | 이제 네 자리 게임 버전을 지원합니다. 기존 런처에서 재설치 없이 업데이트할 수 있습니다. 구형 런처와 GitHub에 표시되는 v0.9.5000은 게임 v0.9.5.0과 같은 버전입니다. |
 | [v0.9.44](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.44) | 궁수갑옷의 손가락과 부츠 경계, 검투사 경갑의 팔 윤곽을 다듬었습니다. 보류했던 페이퍼돌 파츠 17종을 모두 자동 배정에 다시 포함했습니다. |
