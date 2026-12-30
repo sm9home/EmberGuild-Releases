@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.9.42](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.42) | 단원의 개인 의뢰 진행과 결말이 길드 충성도와 경영 담당자 호감도에 반영됩니다. 수색 중인 가족이나 동료와의 약속도 이적 결정에 영향을 줍니다. 단원 정보와 스카우트 화면에서 확인하세요. |
 | [v0.9.41](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.41) | 개인 사연 48종에 후속 의뢰와 선택에 따른 결말을 추가했습니다. 갱도의 흔적에서는 수색 방법에 따라 구조 결과가 달라집니다. 기존에 완료한 의뢰도 단원 명부에서 이어갈 수 있습니다. |
 | [v0.9.40](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.40) | 면접에서 들은 사연 48종이 영입 후 개인 의뢰로 이어집니다. 단원 명부에서 부탁을 확인하고 원정이나 지원금으로 도와주세요. 직업과 과거사를 연결하고 성격별 말투와 역질문, 사건 설명과 행동 묘사를 다듬었습니다. |
 | [v0.9.39](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.39) | 선천 특성 세 가지가 어우러지는 면접 대화 5,793개를 하나씩 검토했습니다. 지원자가 앞서 말한 경험과 뒤이어 보인 행동에 맞춰 꼬리 질문과 답변을 다듬었습니다. |
