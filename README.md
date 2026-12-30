@@ -1,6 +1,6 @@
 # 잿불의 서약 · EmberGuild
 
-**[Windows 64비트 다운로드 · v0.9.5.5](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.5005/EmberGuild-Setup-v0.9.5.5.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
+**[Windows 64비트 다운로드 · v0.9.5.6](https://github.com/sm9home/EmberGuild-Releases/releases/download/v0.9.5006/EmberGuild-Setup-v0.9.5.6.zip)**　·　[최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)　·　[버전별 패치 노트](CHANGELOG.md)
 
 한국어 · 중세 판타지 길드 경영 시뮬레이션 · 개발 중
 
@@ -10,7 +10,7 @@
 
 ## 처음 설치할 때
 
-**EmberGuild-Setup-v0.9.5.5.zip**만 받으세요. 기존 사용자는 EmberGuild.exe에서 업데이트를 승인하면 됩니다.
+**EmberGuild-Setup-v0.9.5.6.zip**만 받으세요. 기존 사용자는 EmberGuild.exe에서 업데이트를 승인하면 됩니다.
 
 1. 위의 **Windows 64비트 다운로드**를 눌러 ZIP을 받으세요. [최신 릴리스](https://github.com/sm9home/EmberGuild-Releases/releases/latest)에서는 **Assets** 아래 이름이 `EmberGuild-Setup-`로 시작하는 ZIP을 선택하세요.
 2. 쓰기 가능한 폴더에 압축을 전부 풀고 `Game` 폴더와 같은 위치의 **`EmberGuild.exe`** 를 실행하세요. Godot 설치는 필요 없습니다.
@@ -33,6 +33,10 @@
 | **세계 제작실** | **원정 계획** |
 | [![세계 지도와 국경, 시작 도시 선택](world-v0.8.50.png)](world-v0.8.50.png) | [![원정지와 작전 지침 선택](trip-v0.8.50.png)](trip-v0.8.50.png) |
 | 시드와 역사 기간을 정하고 도시를 고르세요. 스토리 모드에서는 로건의 길드를 재건하고, 무한 모드에서는 직접 길드장을 맡습니다. | 조를 편성하고 예상 성공률을 살펴보세요. 전투는 단원들이 맡습니다. 같은 지침을 받아도 서로를 구하거나 버릴 수 있고, 전사자는 돌아오지 않습니다. |
+
+## v0.9.5.6 · 길드 안의 범인
+
+거짓말로 과거를 숨긴 흉악범이 금고를 털거나 지급 장비를 들고 달아날 수 있습니다. 원정 중 정체를 알아본 동료를 공격하기도 합니다. 목격자가 없다면 귀환 보고서에 의문사로 남습니다.
 
 ## v0.9.5.5 · 억울한 항의와 뻔뻔한 거짓말
 
