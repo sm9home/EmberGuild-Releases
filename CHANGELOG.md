@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.9.5.0](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.5000) | 이제 네 자리 게임 버전을 지원합니다. 기존 런처에서 재설치 없이 업데이트할 수 있습니다. 구형 런처와 GitHub에 표시되는 v0.9.5000은 게임 v0.9.5.0과 같은 버전입니다. |
 | [v0.9.44](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.44) | 궁수갑옷의 손가락과 부츠 경계, 검투사 경갑의 팔 윤곽을 다듬었습니다. 보류했던 페이퍼돌 파츠 17종을 모두 자동 배정에 다시 포함했습니다. |
 | [v0.9.43](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.43) | 페이퍼돌 V2와 개인 대화 후속 선택지를 추가했습니다. 면접에서 확인한 특성과 숨은 능력치 단서가 채용 후 관찰 기록에 남습니다. 개인 의뢰를 방치하면 신뢰가 떨어집니다. 1부 잔당 소탕과 로건 지원은 결정 후 하루가 넘어갑니다. 런처가 변경된 데이터만 내려받습니다. |
 | [v0.9.42](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.42) | 단원의 개인 의뢰 진행과 결말이 길드 충성도와 경영 담당자 호감도에 반영됩니다. 수색 중인 가족이나 동료와의 약속도 이적 결정에 영향을 줍니다. 단원 정보와 스카우트 화면에서 확인하세요. |
