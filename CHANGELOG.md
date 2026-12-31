@@ -8,6 +8,7 @@
 
 | 버전 | 달라진 점 |
 | --- | --- |
+| [v0.9.5.21](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.5021) | 단원이 한 명이면 체크 즉시 훈련 선택 화면이 열립니다. 여러 명일 때는 체크 후 훈련 선택을 누르세요. 직업 훈련과 개별 능력 훈련을 한 화면에서 고르고 적용 전에 대상자를 확인할 수 있습니다. |
 | [v0.9.5.20](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.5020) | 훈련 현황에서 단원을 여러 명 체크해 직업 훈련, 개별 능력 훈련 또는 자율 활동을 한 번에 지정할 수 있습니다. 페이지를 넘겨도 선택이 유지되며 적용 전에 대상과 성장 한계를 확인할 수 있습니다. |
 | [v0.9.5.19](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.5019) | 훈련장의 첫 화면에서 모든 단원의 지정 훈련, 최근 훈련과 결과, 마지막 능력치 상승일과 상승량을 비교할 수 있습니다. 이름을 누르면 훈련을 변경하고 성과 버튼으로 개인 기록을 확인할 수 있습니다. |
 | [v0.9.5.18](https://github.com/sm9home/EmberGuild-Releases/releases/tag/v0.9.5018) | 개인 훈련 성과의 페이지 버튼을 〈더 최근 기록〉과 〈더 오래된 기록〉으로 바꿔 이동 방향을 명확히 했습니다. |
